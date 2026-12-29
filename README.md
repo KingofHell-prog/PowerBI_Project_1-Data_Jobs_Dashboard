@@ -9,12 +9,12 @@ An interactive two-page **Power BI** dashboard analyzing **479K data job posting
 ### 1. Main Overview Dashboard
 High-level summary of the data job market, including total job count, average job rating, median yearly/hourly compensation, time-series hiring trends, salary scatter plots, and role-level summary tables with sparklines.
 
-![Data Jobs Dashboard Overview](/images/Project1_Page1.png)
+![Data Jobs Dashboard Overview](https://github.com/KingofHell-prog/PowerBI_Project_1-Data_Jobs_Dashboard/blob/main/_Project-1/images/Project1_Page1.png)
 
 ### 2. Job Title Drill-Through Page (Example: Data Analyst)
 Detailed role-specific breakdown triggered via the **Drill Through to Job Title** button, featuring salary range gauges, benefit/requirement donut charts, a global job distribution map, hiring platform rankings, and schedule-type treemaps.
 
-![Job Title Drill Through - Data Analyst](/images/Project1_page2.png)
+![Job Title Drill Through - Data Analyst](https://github.com/KingofHell-prog/PowerBI_Project_1-Data_Jobs_Dashboard/blob/main/_Project-1/images/Project1_page2.png)
 
 ---
 
@@ -51,19 +51,6 @@ Applying the core concepts covered in the course curriculum:
 * **Uncommon Charts (Treemap):** *Job Schedule Type* hierarchy breakdown.
 * **Tables & Sparklines:** *Job Stats* matrix with conditional data bars and in-table *Job Trends* sparklines.
 * **Slicers, Buttons & Bookmarks:** Job Title dropdown slicer, conditional **Drill Through to Job Title** button, and a dynamic **Back** button on the drill-through page.
-
----
-### Page 1: High-Level Market View
-
-![Data Jobs Dashboard Page 1](/images/Project1_Page1.png)  
-
-This is your mission control for the data job market. It showcases key KPIs like total job count, median salaries, and top job titles to give you a quick understanding of what's happening in the job market at a glance.
-
-### Page 2: Job Title Drill Through
-
-![Data Jobs Dashboard Page 2](/images/Project1_Page1.png)  
-
-This is the deep-dive page. From the main dashboard, you can drill through to this view to get specific details for a single job title, including salary ranges, work-from-home stats, top hiring platforms, and a global map of job locations.
 
 ---
 
